@@ -1,0 +1,46 @@
+
+{
+    "directed": false,
+
+    "nodes": [
+        {
+            "id": "A",
+            "label": "Alice",
+            "properties": {
+                "age": 21,
+                "occupation": "Developer"
+            }
+        },
+        {
+            "id": "B",
+            "label": "Bob",
+            "properties": {
+                "age": 23,
+                "occupation": "Designer"
+            }
+        },
+        {
+            "id": "C",
+            "label": "Charlie",
+            "properties": {
+                "age": 20,
+                "occupation": "Student"
+            }
+        },
+        {
+            "id": "D",
+            "label": "David",
+            "properties": {
+                "age": 22,
+                "occupation": "Engineer"
+            }
+        }
+    ],
+
+    "edges": [
+        { "source": "A", "target": "B", "weight": 1 },
+        { "source": "B", "target": "C", "weight": 2 },
+        { "source": "C", "target": "D", "weight": 1 },
+        { "source": "A", "target": "D", "weight": 4 }
+    ]
+}
