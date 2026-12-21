@@ -15,6 +15,7 @@ find_package(nlohmann_json CONFIG REQUIRED)
 add_executable(GraphScope
     src/main.cpp
     src/graph.cpp
+    src/json_parser.cpp
 )
 
 # Include directory
