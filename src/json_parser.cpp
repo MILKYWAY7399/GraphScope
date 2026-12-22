@@ -24,12 +24,24 @@ void JsonParser::buildGraph(Graph& graph){
     for(auto& [userId, userData] : data["users"].items()){ // key-value pairs just like a dict.
         Node user;
         user.id = "User_" + userId;
-        user.label = "DISCORD USER";
+        user.label = "Discord User";
         user.type = "USER";
         user.properties["songs_played"] = userData.value("songs_played" , 0); // 0 is the default value.
         user.properties["listening_time"] = userData.value("listening_time" , 0);
-
         graph.addNode(user);
+    }
+
+    if(!data.contains("guilds") || !data["guilds"].is_object()){
+        throw std::runtime_error("Invalid Json: guilds object missing");
+    }
+    for(auto& [guildId, guildData] : data["guilds"].items()){
+        Node guild;
+        guild.id = "Guild_" + guildId;
+        guild.label = guildId;
+        guild.type = "GUILD";
+        guild.properties["songs_played"] = guildData.value("songs_played" , 0);
+        guild.properties["listening_time"] = guildData.value("listening_time" , 0);
+        graph.addNode(guild);
     }
 
 }
