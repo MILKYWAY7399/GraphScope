@@ -36,3 +36,8 @@ int Graph::countEdges()
 {
     return edges.size();
 }
+
+bool Graph::hasNode(std::string &id)
+{
+    return nodeIndex.find(id) != nodeIndex.end();
+}

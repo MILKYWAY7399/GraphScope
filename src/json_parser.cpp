@@ -54,8 +54,38 @@ void JsonParser::buildGraph(Graph& graph){
             active_in.source = "User_"+ userId;
             active_in.target = "Guild_"+ guildId;
             active_in.type = "ACTIVE_IN";
-            active_in.weight = userData["guilds"].value("songs_played" , 0);
+            active_in.weight = guildData.value("songs_played" , 0);
             graph.addEdge(active_in);
+        }
+    }
+
+
+
+    for(auto& [userId, userData] : data["users"].items()){
+        if(!userData.contains("songs") || !userData["songs"].is_object()){
+            throw std::runtime_error("Invalid Json: Guilds object missing from user data");
+        }
+
+        for(auto& [songName, playCount] : userData["songs"].items()){
+            std::string songId = "Song_" + songName;
+            if(songName.empty()){continue;}
+            if(songId.empty()){continue;}
+            if(!graph.hasNode(songId)){
+                Node song;
+                song.label = songName;
+                song.type = "SONG";
+                song.id = songId;
+                graph.addNode(song);
+            }
+
+            Edge listens_to;
+            listens_to.source = "User_"+userId;
+            listens_to.target = songId;
+            listens_to.type = "LISTENS_TO";
+            listens_to.weight = playCount;
+
+            graph.addEdge(listens_to);
+
         }
     }
 

@@ -13,6 +13,7 @@ public:
     void addEdge(const Edge& edge);
     int countNodes();
     int countEdges();
+    bool hasNode(std::string& id);
 
 private:
     std::vector<Node> nodes;
