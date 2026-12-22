@@ -14,3 +14,22 @@ void JsonParser::loadFile(const std::string &filepath)
     file.close();
     std::cout << "JSON loaded successfully!\n";
 }
+
+// Out of my current vision i am writing this only for my DJ-U-BEE BOT data currently
+void JsonParser::buildGraph(Graph& graph){
+    if(!data.contains("users") || (!data["users"].is_object())){
+        throw std::runtime_error("Invalid Json: users object missing");
+    } 
+
+    for(auto& [userId, userData] : data["users"].items()){ // key-value pairs just like a dict.
+        Node user;
+        user.id = "User_" + userId;
+        user.label = "DISCORD USER";
+        user.type = "USER";
+        user.properties["songs_played"] = userData.value("songs_played" , 0); // 0 is the default value.
+        user.properties["listening_time"] = userData.value("listening_time" , 0);
+
+        graph.addNode(user);
+    }
+
+}
