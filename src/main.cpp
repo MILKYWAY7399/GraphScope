@@ -1,6 +1,7 @@
 #include <iostream>
 #include "graph.h"
 #include "json_parser.h"
+#include "renderer.h"
 
 int main() {
 
@@ -16,7 +17,10 @@ int main() {
     std::cout << "\nNeighbors:\n";
     for (const auto& node : neighbors) {
         std::cout << node.label << " (" << node.type << ")\n";
-}
+    }
+    Renderer renderer;
+    renderer.run(graph);
+
 
     return 0;
 }
