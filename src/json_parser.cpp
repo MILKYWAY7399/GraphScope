@@ -81,7 +81,6 @@ void JsonParser::buildGraph(Graph& graph){
             listens_to.target = songId;
             listens_to.type = "LISTENS_TO";
             listens_to.weight = playCount;
-
             graph.addEdge(listens_to);
 
         }
@@ -92,13 +91,13 @@ void JsonParser::buildGraph(Graph& graph){
             throw std::runtime_error("Invalid Json: Artists object missing from user data");
         }
         for(auto& [artistName, playCount] : userData["artists"].items()){
-            std::string artistId = "Song_" + artistName;
+            std::string artistId = "Artist_" + artistName;
             if(artistName.empty()){continue;}
             if(artistId.empty()){continue;}
             if(!graph.hasNode(artistId)){
                 Node artist;
                 artist.label = artistName;
-                artist.type = "SONG";
+                artist.type = "ARTIST";
                 artist.id = artistId;
                 graph.addNode(artist);
             }
@@ -106,10 +105,57 @@ void JsonParser::buildGraph(Graph& graph){
             Edge listens_to_artist;
             listens_to_artist.source = "User_"+userId;
             listens_to_artist.target = artistId;
-            listens_to_artist.type = "LISTENS_TO";
+            listens_to_artist.type = "LISTENS_TO_ARTIST";
             listens_to_artist.weight = playCount;
-
             graph.addEdge(listens_to_artist);
+        }
+    }
+
+    for(auto& [guildId, guildData] : data["guilds"].items()){
+        if(!guildData.contains("songs") || !guildData["songs"].is_object()){
+            throw std::runtime_error("Invalid Json: songs object missing from guild data");
+        }
+        for(auto& [songName, playCount] : guildData["songs"].items()){
+            std::string songId = "Song_" + songName;
+            if(songName.empty()){continue;}
+            if(songId.empty()){continue;}
+            if(!graph.hasNode(songId)){
+                Node song;
+                song.label = songName;
+                song.type = "SONG";
+                song.id = songId;
+                graph.addNode(song);
+            }
+            Edge played;
+            played.source = "Guild_"+guildId;
+            played.target = songId;
+            played.type = "PLAYED";
+            played.weight = playCount;
+            graph.addEdge(played);
+        }
+    }
+    for(auto& [guildId, guildData] : data["guilds"].items()){
+        if(!guildData.contains("artists") || !guildData["artists"].is_object()){
+            throw std::runtime_error("Invalid Json: songs object missing from guild data");
+        }
+        for(auto& [artistName, playCount] : guildData["artists"].items()){
+            std::string artistId = "Artist_" + artistName;
+            if(artistName.empty()){continue;}
+            if(artistId.empty()){continue;}
+            if(!graph.hasNode(artistId)){
+                Node artist;
+                artist.label = artistName;
+                artist.type = "ARTIST";
+                artist.id = artistId;
+                graph.addNode(artist);
+            }
+
+            Edge played_artist;
+            played_artist.source = "Guild_"+guildId;
+            played_artist.target = artistId;
+            played_artist.type = "PLAYED_ARTIST";
+            played_artist.weight = playCount;
+            graph.addEdge(played_artist);
         }
     }
 
