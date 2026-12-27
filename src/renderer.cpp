@@ -4,6 +4,10 @@
 
 void Renderer::run(const Graph& graph){
     InitWindow(1200, 800, "GraphScope");
+    camera.target = {600,400}; // Centre of the circle
+    camera.offset = {600,400};
+    camera.rotation = 0;
+    camera.zoom = 1.0f;
     SetTargetFPS(60);
     generateLayoutCircular(graph);
     while (!WindowShouldClose()) {
@@ -35,6 +39,12 @@ void Renderer::generateLayoutCircular(const Graph &graph)
 
 void Renderer::drawGraph(const Graph &graph)
 {
+    for (const auto& edge : graph.getEdges()) {
+        Vector2 start = nodePositions.at(edge.source);
+        Vector2 end = nodePositions.at(edge.target);
+        DrawLineEx(start, end, 2.0f, GRAY);
+    }
+
     for(const auto& node: graph.getNodes()){
         Vector2 position = nodePositions.at(node.id);
         Color color = WHITE;
@@ -43,11 +53,5 @@ void Renderer::drawGraph(const Graph &graph)
         if(node.type == "SONG"){color = GREEN;}
         if(node.type == "ARTIST"){color = PURPLE;}
         DrawCircleV(position, 10, color);
-    }
-
-    for (const auto& edge : graph.getEdges()) {
-        Vector2 start = nodePositions.at(edge.source);
-        Vector2 end = nodePositions.at(edge.target);
-        DrawLineEx(start, end, 2.0f, GRAY);
     }
 }
