@@ -13,6 +13,6 @@ private:
     void generateLayoutCluster(const Graph& graph);
     void drawGraph(const Graph& graph);
     void updateCamera();
-    void arrangeCluster(const std::vector<const Node*> cluster, Vector2 centre, float r);
+    void arrangeCluster(const std::vector<const Node*>& cluster, Vector2 centre, float r);
     Camera2D camera = {0};
 };
