@@ -11,8 +11,10 @@ void Renderer::run(const Graph& graph){
     SetTargetFPS(60);
     generateLayoutCircular(graph);
     while (!WindowShouldClose()) {
+        updateCamera();
         BeginDrawing();
         ClearBackground(Color{18, 18, 24, 255});
+        BeginMode2D(camera);
         drawGraph(graph);
         DrawText("GraphScope", 30, 25, 30, RAYWHITE);
         EndDrawing();
@@ -54,4 +56,13 @@ void Renderer::drawGraph(const Graph &graph)
         if(node.type == "ARTIST"){color = PURPLE;}
         DrawCircleV(position, 10, color);
     }
+}
+
+void Renderer::updateCamera(){
+    float wheel = GetMouseWheelMove();
+    if(wheel != 0){
+        camera.zoom += wheel * 0.1f;
+    }
+    if(camera.zoom < 0.1f){camera.zoom = 0.1f;}
+    if(camera.zoom > 5.0f){camera.zoom = 5.0f;}
 }

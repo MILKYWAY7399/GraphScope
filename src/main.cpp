@@ -14,10 +14,6 @@ int main() {
     std::cout << "Edges: " << graph.countEdges() << '\n';
 
     auto neighbors = graph.getNeighbours("User_806862741528510544");
-    std::cout << "\nNeighbors:\n";
-    for (const auto& node : neighbors) {
-        std::cout << node.label << " (" << node.type << ")\n";
-    }
     Renderer renderer;
     renderer.run(graph);
 

@@ -12,5 +12,6 @@ private:
     std::unordered_map<std::string, Vector2> nodePositions;
     void generateLayoutCircular(const Graph& graph);
     void drawGraph(const Graph& graph);
+    void updateCamera();
     Camera2D camera = {0};
 };
