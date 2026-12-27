@@ -1,6 +1,7 @@
 #include "renderer.h"
 #include "raylib.h"
 #include <cmath>
+#include <vector>
 
 void Renderer::run(const Graph& graph){
     InitWindow(1200, 800, "GraphScope");
@@ -9,7 +10,7 @@ void Renderer::run(const Graph& graph){
     camera.rotation = 0;
     camera.zoom = 1.0f;
     SetTargetFPS(60);
-    generateLayoutCircular(graph);
+    generateLayoutCluster(graph);
     while (!WindowShouldClose()) {
         updateCamera();
         BeginDrawing();
@@ -25,22 +26,42 @@ void Renderer::run(const Graph& graph){
     }
     CloseWindow();
 }
-
-void Renderer::generateLayoutCircular(const Graph &graph)
+void Renderer::arrangeCluster(const std::vector<const Node *> cluster, Vector2 centre, float r)
 {
-    const auto& nodes = graph.getNodes();
-    float centreX = 640;
-    float centreY = 400;
-    float r = 300;
-    int total = nodes.size();
+    int total = cluster.size();
     for(int i=0; i<total; i++){
-        float angle = (2.0f* PI* i )/ total;
-        Vector2 position = {
-            centreX + r*cosf(angle),
-            centreY + r*sinf(angle)
-        };
-        nodePositions[nodes[i].id] = position;
+        float angle = (2.0f*PI*i)/total;
+        Vector2 position = {centre.x + r*cosf(angle) , centre.y+ r*sinf(angle)};
+        nodePositions[cluster[i]->id] = position;
     }
+}
+// We use -> instead of . because its a pointer array now which stores address of node instead of actual node.
+
+void Renderer::generateLayoutCluster(const Graph &graph)
+{
+    std::vector<const Node*> users;
+    std::vector<const Node*> guilds;
+    std::vector<const Node*> songs;
+    std::vector<const Node*> artists;
+
+    for(const auto& node : graph.getNodes()){
+        if(node.type == "USER"){
+            users.push_back(&node);
+        }
+        else if(node.type == "GUILD"){
+            guilds.push_back(&node);
+        }
+        else if(node.type == "SONG"){
+            songs.push_back(&node);
+        }
+        else if(node.type == "ARTIST"){
+            artists.push_back(&node);
+        }
+    }
+    arrangeCluster(users,   {300, 250}, 140);
+    arrangeCluster(guilds,  {900, 250}, 140);
+    arrangeCluster(songs,   {300, 600}, 140);
+    arrangeCluster(artists, {900, 600}, 140);
 }
 
 void Renderer::drawGraph(const Graph &graph)
@@ -58,7 +79,6 @@ void Renderer::drawGraph(const Graph &graph)
         if(node.type == "GUILD"){color = ORANGE;}
         if(node.type == "SONG"){color = GREEN;}
         if(node.type == "ARTIST"){color = PURPLE;}
-        DrawCircleV(position, 12, color);
         DrawCircleV(position, 12, color);
         DrawText(node.label.c_str(),position.x + 16,position.y - 8,14,RAYWHITE);
     }

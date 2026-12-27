@@ -24,7 +24,7 @@ void JsonParser::buildGraph(Graph& graph){
     for(auto& [userId, userData] : data["users"].items()){ // key-value pairs just like a dict.
         Node user;
         user.id = "User_" + userId;
-        user.label = "Discord User";
+        user.label = "Discord User_" + userId;
         user.type = "USER";
         user.properties["songs_played"] = userData.value("songs_played" , 0); // 0 is the default value.
         user.properties["listening_time"] = userData.value("listening_time" , 0);

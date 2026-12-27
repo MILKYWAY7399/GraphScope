@@ -10,8 +10,9 @@ public:
 
 private:
     std::unordered_map<std::string, Vector2> nodePositions;
-    void generateLayoutCircular(const Graph& graph);
+    void generateLayoutCluster(const Graph& graph);
     void drawGraph(const Graph& graph);
     void updateCamera();
+    void arrangeCluster(const std::vector<const Node*> cluster, Vector2 centre, float r);
     Camera2D camera = {0};
 };
