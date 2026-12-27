@@ -15,6 +15,8 @@ public:
     int countEdges();
     bool hasNode(const std::string& id);
     std::vector<Node> getNeighbours(const std::string& nodeId);
+    const std::vector<Node>& getNodes() const;
+    const std::vector<Edge>& getEdges() const;
 
 private:
     std::vector<Node> nodes;

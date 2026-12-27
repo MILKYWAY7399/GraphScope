@@ -1,15 +1,47 @@
 #include "renderer.h"
 #include "raylib.h"
+#include <cmath>
 
 void Renderer::run(const Graph& graph){
     InitWindow(1200, 800, "GraphScope");
     SetTargetFPS(60);
-
+    generateLayoutCircular(graph);
     while (!WindowShouldClose()) {
         BeginDrawing();
         ClearBackground(Color{18, 18, 24, 255});
-        DrawFPS(1180, 20);
+        drawGraph(graph);
+        DrawText("GraphScope", 30, 25, 30, RAYWHITE);
         EndDrawing();
     }
     CloseWindow();
+}
+
+void Renderer::generateLayoutCircular(const Graph &graph)
+{
+    const auto& nodes = graph.getNodes();
+    float centreX = 640;
+    float centreY = 400;
+    float r = 300;
+    int total = nodes.size();
+    for(int i=0; i<total; i++){
+        float angle = (2.0f* PI* i )/ total;
+        Vector2 position = {
+            centreX + r*cosf(angle),
+            centreY + r*sinf(angle)
+        };
+        nodePositions[nodes[i].id] = position;
+    }
+}
+
+void Renderer::drawGraph(const Graph &graph)
+{
+    for(const auto& node: graph.getNodes()){
+        Vector2 position = nodePositions.at(node.id);
+        Color color = WHITE;
+        if(node.type == "USER"){color = SKYBLUE;}
+        if(node.type == "GUILD"){color = ORANGE;}
+        if(node.type == "SONG"){color = GREEN;}
+        if(node.type == "ARTIST"){color = PURPLE;}
+        DrawCircleV(position, 10, color);
+    }
 }

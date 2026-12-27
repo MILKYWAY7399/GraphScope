@@ -61,3 +61,11 @@ std::vector<Node> Graph::getNeighbours(const std::string &nodeId)
     }
     return neighbours;
 }
+
+const std::vector<Node>& Graph::getNodes() const {
+    return nodes;
+}
+
+const std::vector<Edge>& Graph::getEdges() const {
+    return edges;
+}
