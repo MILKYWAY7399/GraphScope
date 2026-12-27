@@ -16,6 +16,10 @@ void Renderer::run(const Graph& graph){
         ClearBackground(Color{18, 18, 24, 255});
         BeginMode2D(camera);
         drawGraph(graph);
+        DrawText("USERS", 30, 100, 18, SKYBLUE);
+        DrawText("GUILDS", 30, 125, 18, ORANGE);
+        DrawText("SONGS", 30, 150, 18, GREEN);
+        DrawText("ARTISTS", 30, 175, 18, PURPLE);
         DrawText("GraphScope", 30, 25, 30, RAYWHITE);
         EndDrawing();
     }
@@ -54,7 +58,9 @@ void Renderer::drawGraph(const Graph &graph)
         if(node.type == "GUILD"){color = ORANGE;}
         if(node.type == "SONG"){color = GREEN;}
         if(node.type == "ARTIST"){color = PURPLE;}
-        DrawCircleV(position, 10, color);
+        DrawCircleV(position, 12, color);
+        DrawCircleV(position, 12, color);
+        DrawText(node.label.c_str(),position.x + 16,position.y - 8,14,RAYWHITE);
     }
 }
 
@@ -65,4 +71,13 @@ void Renderer::updateCamera(){
     }
     if(camera.zoom < 0.1f){camera.zoom = 0.1f;}
     if(camera.zoom > 5.0f){camera.zoom = 5.0f;}
+
+    if(IsMouseButtonDown(MOUSE_BUTTON_MIDDLE)){
+        Vector2 delta = GetMouseDelta();
+        delta.x *= (-1/camera.zoom);
+        delta.y *= (-1/camera.zoom);
+        camera.target.x += delta.x;
+        camera.target.y += delta.y; 
+    }
 }
+
