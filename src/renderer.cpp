@@ -44,4 +44,10 @@ void Renderer::drawGraph(const Graph &graph)
         if(node.type == "ARTIST"){color = PURPLE;}
         DrawCircleV(position, 10, color);
     }
+
+    for (const auto& edge : graph.getEdges()) {
+        Vector2 start = nodePositions.at(edge.source);
+        Vector2 end = nodePositions.at(edge.target);
+        DrawLineEx(start, end, 2.0f, GRAY);
+    }
 }
