@@ -1,0 +1,1382 @@
+{
+    "users": {
+        "806862741528510544": {
+            "songs_played": 185,
+            "listening_time": 47159000,
+            "songs": {
+                "505": 4,
+                "Paro": 1,
+                "Teri Yaad": 1,
+                "End of Beginning": 5,
+                "Apocalypse": 5,
+                "End of Time": 2,
+                "Jigsaw Falling Into Place": 1,
+                "Your Eyes (feat. Taqiya Zaman)": 2,
+                "Humsafar": 10,
+                "TUM SE HI": 7,
+                "Tere Liye": 1,
+                "Bang Bang": 1,
+                "Senorita": 1,
+                "Ek Main Aur Ekk Tu": 1,
+                "MATARGASHTI": 1,
+                "DIL KAA JO HAAL HAI": 1,
+                "Chahun Main Ya Naa": 7,
+                "AGAR TUM SAATH HO": 6,
+                "Sanam Re": 8,
+                "Raabta": 6,
+                "Khuda Jaane (From \"Bachna Ae Haseeno\")": 7,
+                "Dil Diyan Gallan (From \"Tiger Zinda Hai\")": 5,
+                "Paaro": 4,
+                "Pursuing My True Self": 7,
+                "Life Will Change": 15,
+                "Last Surprise": 3,
+                "Color Your Night": 6,
+                "Full Moon Full Life": 5,
+                "Reflections": 54,
+                "Wake Up, Get Up, Get Out There": 1,
+                "Burn My Dread (\"P3D\" ver.)": 3,
+                "It's Going Down Now": 1,
+                "Burn My Dread": 1,
+                "Weird Fishes / Arpeggi": 1,
+                "Reflections (Instrumental)": 1
+            },
+            "artists": {
+                "Arctic Monkeys": 4,
+                "Aditya Rikhari": 6,
+                "Djo": 5,
+                "Cigarettes After Sex": 5,
+                "K-391": 2,
+                "Radiohead": 2,
+                "Barney Sku": 2,
+                "Akhil Sachdeva": 10,
+                "MOHIT CHAUHAN": 7,
+                "Atif Aslam": 1,
+                "Vishal-Shekhar, Benny Dayal, & Neeti Mohan": 1,
+                "Farhan Akhtar | Hrithik Roshan | Abhay Deol | Maria Del Mar Fernandez": 1,
+                "Benny Dayal": 1,
+                "Mohit Chauhan": 1,
+                "ABHIJEET BHATTACHARYA": 1,
+                "Palak Muchhal": 7,
+                "Arijit Singh": 6,
+                "Mithoon": 8,
+                "Pritam": 6,
+                "Vishal and Sheykhar": 12,
+                "Shihoko Hirata": 7,
+                "Lyn": 19,
+                "Lotus Juice": 6,
+                "Azumi Takahashi": 6,
+                "The Neighbourhood": 54,
+                "Yumi Kawamura": 4,
+                "Alhanii": 1
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 134,
+                    "listening_time": 33278000,
+                    "songs": {
+                        "505": 4,
+                        "Paro": 1,
+                        "Teri Yaad": 1,
+                        "End of Beginning": 5,
+                        "Apocalypse": 4,
+                        "End of Time": 2,
+                        "Jigsaw Falling Into Place": 1,
+                        "Your Eyes (feat. Taqiya Zaman)": 2,
+                        "Humsafar": 5,
+                        "TUM SE HI": 2,
+                        "Tere Liye": 1,
+                        "Bang Bang": 1,
+                        "Senorita": 1,
+                        "Ek Main Aur Ekk Tu": 1,
+                        "MATARGASHTI": 1,
+                        "DIL KAA JO HAAL HAI": 1,
+                        "Chahun Main Ya Naa": 2,
+                        "AGAR TUM SAATH HO": 2,
+                        "Sanam Re": 4,
+                        "Raabta": 2,
+                        "Khuda Jaane (From \"Bachna Ae Haseeno\")": 3,
+                        "Dil Diyan Gallan (From \"Tiger Zinda Hai\")": 1,
+                        "Paaro": 1,
+                        "Pursuing My True Self": 6,
+                        "Life Will Change": 13,
+                        "Last Surprise": 2,
+                        "Color Your Night": 3,
+                        "Full Moon Full Life": 3,
+                        "Reflections": 54,
+                        "Wake Up, Get Up, Get Out There": 1,
+                        "Weird Fishes / Arpeggi": 1,
+                        "Burn My Dread (\"P3D\" ver.)": 2,
+                        "Reflections (Instrumental)": 1
+                    },
+                    "artists": {
+                        "Arctic Monkeys": 4,
+                        "Aditya Rikhari": 3,
+                        "Djo": 5,
+                        "Cigarettes After Sex": 4,
+                        "K-391": 2,
+                        "Radiohead": 2,
+                        "Barney Sku": 2,
+                        "Akhil Sachdeva": 5,
+                        "MOHIT CHAUHAN": 2,
+                        "Atif Aslam": 1,
+                        "Vishal-Shekhar, Benny Dayal, & Neeti Mohan": 1,
+                        "Farhan Akhtar | Hrithik Roshan | Abhay Deol | Maria Del Mar Fernandez": 1,
+                        "Benny Dayal": 1,
+                        "Mohit Chauhan": 1,
+                        "ABHIJEET BHATTACHARYA": 1,
+                        "Palak Muchhal": 2,
+                        "Arijit Singh": 2,
+                        "Mithoon": 4,
+                        "Pritam": 2,
+                        "Vishal and Sheykhar": 4,
+                        "Shihoko Hirata": 6,
+                        "Lyn": 16,
+                        "Lotus Juice": 3,
+                        "Azumi Takahashi": 3,
+                        "The Neighbourhood": 54,
+                        "Yumi Kawamura": 2,
+                        "Alhanii": 1
+                    }
+                },
+                "1449869871692255304": {
+                    "songs_played": 48,
+                    "listening_time": 13096000,
+                    "songs": {
+                        "TUM SE HI": 5,
+                        "Chahun Main Ya Naa": 5,
+                        "AGAR TUM SAATH HO": 4,
+                        "Sanam Re": 4,
+                        "Humsafar": 5,
+                        "Raabta": 4,
+                        "Khuda Jaane (From \"Bachna Ae Haseeno\")": 4,
+                        "Dil Diyan Gallan (From \"Tiger Zinda Hai\")": 4,
+                        "Paaro": 3,
+                        "Apocalypse": 1,
+                        "Color Your Night": 2,
+                        "Full Moon Full Life": 1,
+                        "Burn My Dread (\"P3D\" ver.)": 1,
+                        "Life Will Change": 1,
+                        "Last Surprise": 1,
+                        "It's Going Down Now": 1,
+                        "Pursuing My True Self": 1,
+                        "Burn My Dread": 1
+                    },
+                    "artists": {
+                        "MOHIT CHAUHAN": 5,
+                        "Palak Muchhal": 5,
+                        "Arijit Singh": 4,
+                        "Mithoon": 4,
+                        "Akhil Sachdeva": 5,
+                        "Pritam": 4,
+                        "Vishal and Sheykhar": 8,
+                        "Aditya Rikhari": 3,
+                        "Cigarettes After Sex": 1,
+                        "Lotus Juice": 2,
+                        "Azumi Takahashi": 2,
+                        "Yumi Kawamura": 2,
+                        "Lyn": 2,
+                        "Shihoko Hirata": 1
+                    }
+                },
+                "773555947524063253": {
+                    "songs_played": 3,
+                    "listening_time": 785000,
+                    "songs": {
+                        "Life Will Change": 1,
+                        "Color Your Night": 1,
+                        "Full Moon Full Life": 1
+                    },
+                    "artists": {
+                        "Lyn": 1,
+                        "Lotus Juice": 1,
+                        "Azumi Takahashi": 1
+                    }
+                }
+            }
+        },
+        "871243514917290045": {
+            "songs_played": 1,
+            "listening_time": 71000,
+            "songs": {
+                "Paro": 1
+            },
+            "artists": {
+                "Aditya Rikhari": 1
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 1,
+                    "listening_time": 71000,
+                    "songs": {
+                        "Paro": 1
+                    },
+                    "artists": {
+                        "Aditya Rikhari": 1
+                    }
+                }
+            }
+        },
+        "879769812346236988": {
+            "songs_played": 8,
+            "listening_time": 2281000,
+            "songs": {
+                "Humsafar": 2,
+                "TUM SE HI": 1,
+                "Tere Liye": 1,
+                "Bang Bang": 1,
+                "Senorita": 1,
+                "Ek Main Aur Ekk Tu": 1,
+                "MATARGASHTI": 1
+            },
+            "artists": {
+                "Akhil Sachdeva": 2,
+                "MOHIT CHAUHAN": 1,
+                "Atif Aslam": 1,
+                "Vishal-Shekhar, Benny Dayal, & Neeti Mohan": 1,
+                "Farhan Akhtar | Hrithik Roshan | Abhay Deol | Maria Del Mar Fernandez": 1,
+                "Benny Dayal": 1,
+                "Mohit Chauhan": 1
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 8,
+                    "listening_time": 2281000,
+                    "songs": {
+                        "Humsafar": 2,
+                        "TUM SE HI": 1,
+                        "Tere Liye": 1,
+                        "Bang Bang": 1,
+                        "Senorita": 1,
+                        "Ek Main Aur Ekk Tu": 1,
+                        "MATARGASHTI": 1
+                    },
+                    "artists": {
+                        "Akhil Sachdeva": 2,
+                        "MOHIT CHAUHAN": 1,
+                        "Atif Aslam": 1,
+                        "Vishal-Shekhar, Benny Dayal, & Neeti Mohan": 1,
+                        "Farhan Akhtar | Hrithik Roshan | Abhay Deol | Maria Del Mar Fernandez": 1,
+                        "Benny Dayal": 1,
+                        "Mohit Chauhan": 1
+                    }
+                }
+            }
+        },
+        "696015450135330829": {
+            "songs_played": 14,
+            "listening_time": 2968000,
+            "songs": {
+                "Pursuing My True Self": 3,
+                "Life Will Change": 2,
+                "Last Surprise": 2,
+                "Color Your Night": 2,
+                "Full Moon Full Life": 2,
+                "Burn My Dread (\"P3D\" ver.)": 1,
+                "It's Going Down Now": 1,
+                "Burn My Dread": 1
+            },
+            "artists": {
+                "Shihoko Hirata": 3,
+                "Lyn": 4,
+                "Lotus Juice": 2,
+                "Azumi Takahashi": 3,
+                "Yumi Kawamura": 2
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 6,
+                    "listening_time": 1293000,
+                    "songs": {
+                        "Pursuing My True Self": 2,
+                        "Life Will Change": 1,
+                        "Last Surprise": 1,
+                        "Color Your Night": 1,
+                        "Full Moon Full Life": 1
+                    },
+                    "artists": {
+                        "Shihoko Hirata": 2,
+                        "Lyn": 2,
+                        "Lotus Juice": 1,
+                        "Azumi Takahashi": 1
+                    }
+                },
+                "1449869871692255304": {
+                    "songs_played": 8,
+                    "listening_time": 1675000,
+                    "songs": {
+                        "Color Your Night": 1,
+                        "Full Moon Full Life": 1,
+                        "Burn My Dread (\"P3D\" ver.)": 1,
+                        "Life Will Change": 1,
+                        "Last Surprise": 1,
+                        "It's Going Down Now": 1,
+                        "Pursuing My True Self": 1,
+                        "Burn My Dread": 1
+                    },
+                    "artists": {
+                        "Lotus Juice": 1,
+                        "Azumi Takahashi": 2,
+                        "Yumi Kawamura": 2,
+                        "Lyn": 2,
+                        "Shihoko Hirata": 1
+                    }
+                }
+            }
+        },
+        "773555853885964308": {
+            "songs_played": 3,
+            "listening_time": 785000,
+            "songs": {
+                "Life Will Change": 1,
+                "Color Your Night": 1,
+                "Full Moon Full Life": 1
+            },
+            "artists": {
+                "Lyn": 1,
+                "Lotus Juice": 1,
+                "Azumi Takahashi": 1
+            },
+            "guilds": {
+                "773555947524063253": {
+                    "songs_played": 3,
+                    "listening_time": 785000,
+                    "songs": {
+                        "Life Will Change": 1,
+                        "Color Your Night": 1,
+                        "Full Moon Full Life": 1
+                    },
+                    "artists": {
+                        "Lyn": 1,
+                        "Lotus Juice": 1,
+                        "Azumi Takahashi": 1
+                    }
+                }
+            }
+        },
+        "1345023166455480433": {
+            "songs_played": 1,
+            "listening_time": 263000,
+            "songs": {
+                "Life Will Change": 1
+            },
+            "artists": {
+                "Lyn": 1
+            },
+            "guilds": {
+                "773555947524063253": {
+                    "songs_played": 1,
+                    "listening_time": 263000,
+                    "songs": {
+                        "Life Will Change": 1
+                    },
+                    "artists": {
+                        "Lyn": 1
+                    }
+                }
+            }
+        },
+        "1397644000630149191": {
+            "songs_played": 3,
+            "listening_time": 785000,
+            "songs": {
+                "Life Will Change": 1,
+                "Color Your Night": 1,
+                "Full Moon Full Life": 1
+            },
+            "artists": {
+                "Lyn": 1,
+                "Lotus Juice": 1,
+                "Azumi Takahashi": 1
+            },
+            "guilds": {
+                "773555947524063253": {
+                    "songs_played": 3,
+                    "listening_time": 785000,
+                    "songs": {
+                        "Life Will Change": 1,
+                        "Color Your Night": 1,
+                        "Full Moon Full Life": 1
+                    },
+                    "artists": {
+                        "Lyn": 1,
+                        "Lotus Juice": 1,
+                        "Azumi Takahashi": 1
+                    }
+                }
+            }
+        },
+        "607476596336623617": {
+            "songs_played": 1,
+            "listening_time": 245000,
+            "songs": {
+                "Reflections": 1
+            },
+            "artists": {
+                "The Neighbourhood": 1
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 1,
+                    "listening_time": 245000,
+                    "songs": {
+                        "Reflections": 1
+                    },
+                    "artists": {
+                        "The Neighbourhood": 1
+                    }
+                }
+            }
+        },
+        "100000000000000001": {
+            "songs_played": 45,
+            "listening_time": 10800,
+            "songs": {
+                "After Dark": 15,
+                "The Less I Know The Better": 12,
+                "505": 18
+            },
+            "artists": {
+                "Mr.Kitty": 15,
+                "Tame Impala": 12,
+                "Arctic Monkeys": 18
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 30,
+                    "listening_time": 7200,
+                    "songs": {
+                        "After Dark": 10,
+                        "505": 20
+                    },
+                    "artists": {
+                        "Mr.Kitty": 10,
+                        "Arctic Monkeys": 20
+                    }
+                }
+            }
+        },
+        "100000000000000002": {
+            "songs_played": 32,
+            "listening_time": 8500,
+            "songs": {
+                "Sweater Weather": 14,
+                "Reflections": 8,
+                "505": 10
+            },
+            "artists": {
+                "The Neighbourhood": 14,
+                "Toshifumi Hinata": 8,
+                "Arctic Monkeys": 10
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 32,
+                    "listening_time": 8500,
+                    "songs": {
+                        "Sweater Weather": 14,
+                        "Reflections": 8,
+                        "505": 10
+                    },
+                    "artists": {
+                        "The Neighbourhood": 14,
+                        "Toshifumi Hinata": 8,
+                        "Arctic Monkeys": 10
+                    }
+                }
+            }
+        },
+        "100000000000000003": {
+            "songs_played": 25,
+            "listening_time": 6400,
+            "songs": {
+                "Space Song": 12,
+                "Apocalypse": 8,
+                "After Dark": 5
+            },
+            "artists": {
+                "Beach House": 12,
+                "Cigarettes After Sex": 8,
+                "Mr.Kitty": 5
+            },
+            "guilds": {
+                "200000000000000001": {
+                    "songs_played": 25,
+                    "listening_time": 6400,
+                    "songs": {
+                        "Space Song": 12,
+                        "Apocalypse": 8,
+                        "After Dark": 5
+                    },
+                    "artists": {
+                        "Beach House": 12,
+                        "Cigarettes After Sex": 8,
+                        "Mr.Kitty": 5
+                    }
+                }
+            }
+        },
+        "100000000000000004": {
+            "songs_played": 42,
+            "listening_time": 10800,
+            "songs": {
+                "505": 15,
+                "Do I Wanna Know?": 12,
+                "Sweater Weather": 15
+            },
+            "artists": {
+                "Arctic Monkeys": 27,
+                "The Neighbourhood": 15
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 42,
+                    "listening_time": 10800,
+                    "songs": {
+                        "505": 15,
+                        "Do I Wanna Know?": 12,
+                        "Sweater Weather": 15
+                    },
+                    "artists": {
+                        "Arctic Monkeys": 27,
+                        "The Neighbourhood": 15
+                    }
+                }
+            }
+        },
+        "100000000000000005": {
+            "songs_played": 36,
+            "listening_time": 9200,
+            "songs": {
+                "Space Song": 18,
+                "Apocalypse": 10,
+                "Nothing's Gonna Hurt You Baby": 8
+            },
+            "artists": {
+                "Beach House": 18,
+                "Cigarettes After Sex": 18
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 36,
+                    "listening_time": 9200,
+                    "songs": {
+                        "Space Song": 18,
+                        "Apocalypse": 10,
+                        "Nothing's Gonna Hurt You Baby": 8
+                    },
+                    "artists": {
+                        "Beach House": 18,
+                        "Cigarettes After Sex": 18
+                    }
+                }
+            }
+        },
+        "100000000000000006": {
+            "songs_played": 29,
+            "listening_time": 7600,
+            "songs": {
+                "After Dark": 12,
+                "The Perfect Girl": 9,
+                "Metamodernity": 8
+            },
+            "artists": {
+                "Mr.Kitty": 21,
+                "Vansire": 8
+            },
+            "guilds": {
+                "200000000000000001": {
+                    "songs_played": 29,
+                    "listening_time": 7600,
+                    "songs": {
+                        "After Dark": 12,
+                        "The Perfect Girl": 9,
+                        "Metamodernity": 8
+                    },
+                    "artists": {
+                        "Mr.Kitty": 21,
+                        "Vansire": 8
+                    }
+                }
+            }
+        },
+        "100000000000000007": {
+            "songs_played": 51,
+            "listening_time": 13200,
+            "songs": {
+                "Reflections": 20,
+                "Resonance": 18,
+                "A Real Hero": 13
+            },
+            "artists": {
+                "Toshifumi Hinata": 20,
+                "HOME": 18,
+                "College": 13
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 51,
+                    "listening_time": 13200,
+                    "songs": {
+                        "Reflections": 20,
+                        "Resonance": 18,
+                        "A Real Hero": 13
+                    },
+                    "artists": {
+                        "Toshifumi Hinata": 20,
+                        "HOME": 18,
+                        "College": 13
+                    }
+                }
+            }
+        },
+        "100000000000000008": {
+            "songs_played": 33,
+            "listening_time": 8700,
+            "songs": {
+                "505": 11,
+                "Space Song": 12,
+                "Apocalypse": 10
+            },
+            "artists": {
+                "Arctic Monkeys": 11,
+                "Beach House": 12,
+                "Cigarettes After Sex": 10
+            },
+            "guilds": {
+                "200000000000000001": {
+                    "songs_played": 33,
+                    "listening_time": 8700,
+                    "songs": {
+                        "505": 11,
+                        "Space Song": 12,
+                        "Apocalypse": 10
+                    },
+                    "artists": {
+                        "Arctic Monkeys": 11,
+                        "Beach House": 12,
+                        "Cigarettes After Sex": 10
+                    }
+                }
+            }
+        },
+        "100000000000000009": {
+            "songs_played": 47,
+            "listening_time": 12100,
+            "songs": {
+                "After Dark": 17,
+                "Sweater Weather": 15,
+                "Reflections": 15
+            },
+            "artists": {
+                "Mr.Kitty": 17,
+                "The Neighbourhood": 15,
+                "Toshifumi Hinata": 15
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 47,
+                    "listening_time": 12100,
+                    "songs": {
+                        "After Dark": 17,
+                        "Sweater Weather": 15,
+                        "Reflections": 15
+                    },
+                    "artists": {
+                        "Mr.Kitty": 17,
+                        "The Neighbourhood": 15,
+                        "Toshifumi Hinata": 15
+                    }
+                }
+            }
+        },
+        "100000000000000010": {
+            "songs_played": 38,
+            "listening_time": 9900,
+            "songs": {
+                "Resonance": 14,
+                "Metamodernity": 12,
+                "A Real Hero": 12
+            },
+            "artists": {
+                "HOME": 14,
+                "Vansire": 12,
+                "College": 12
+            },
+            "guilds": {
+                "200000000000000001": {
+                    "songs_played": 38,
+                    "listening_time": 9900,
+                    "songs": {
+                        "Resonance": 14,
+                        "Metamodernity": 12,
+                        "A Real Hero": 12
+                    },
+                    "artists": {
+                        "HOME": 14,
+                        "Vansire": 12,
+                        "College": 12
+                    }
+                }
+            }
+        },
+        "100000000000000011": {
+            "songs_played": 24,
+            "listening_time": 6100,
+            "songs": {
+                "505": 8,
+                "Do I Wanna Know?": 9,
+                "The Perfect Girl": 7
+            },
+            "artists": {
+                "Arctic Monkeys": 17,
+                "Mr.Kitty": 7
+            },
+            "guilds": {
+                "1460647209052803314": {
+                    "songs_played": 24,
+                    "listening_time": 6100,
+                    "songs": {
+                        "505": 8,
+                        "Do I Wanna Know?": 9,
+                        "The Perfect Girl": 7
+                    },
+                    "artists": {
+                        "Arctic Monkeys": 17,
+                        "Mr.Kitty": 7
+                    }
+                }
+            }
+        },
+        "100000000000000012": {
+            "songs_played": 31,
+            "listening_time": 8100,
+            "songs": {
+                "Space Song": 13,
+                "Nothing's Gonna Hurt You Baby": 10,
+                "Resonance": 8
+            },
+            "artists": {
+                "Beach House": 13,
+                "Cigarettes After Sex": 10,
+                "HOME": 8
+            },
+            "guilds": {
+                "200000000000000001": {
+                    "songs_played": 31,
+                    "listening_time": 8100,
+                    "songs": {
+                        "Space Song": 13,
+                        "Nothing's Gonna Hurt You Baby": 10,
+                        "Resonance": 8
+                    },
+                    "artists": {
+                        "Beach House": 13,
+                        "Cigarettes After Sex": 10,
+                        "HOME": 8
+                    }
+                }
+            }
+        },
+        "100000000000000013": {
+            "songs_played": 44,
+            "listening_time": 11400,
+            "songs": {
+                "After Dark": 16,
+                "Metamodernity": 12,
+                "505": 16
+            },
+            "artists": {
+                "Mr.Kitty": 16,
+                "Vansire": 12,
+                "Arctic Monkeys": 16
+            },
+            "guilds": {
+                "200000000000000001": {
+                    "songs_played": 44,
+                    "listening_time": 11400,
+                    "songs": {
+                        "After Dark": 16,
+                        "Metamodernity": 12,
+                        "505": 16
+                    },
+                    "artists": {
+                        "Mr.Kitty": 16,
+                        "Vansire": 12,
+                        "Arctic Monkeys": 16
+                    }
+                }
+            }
+        },
+        "200000000000000001": {
+            "songs_played": 44,
+            "listening_time": 9240000,
+            "songs": {
+                "Midnight City": 18,
+                "Wait": 14,
+                "Intro": 12
+            },
+            "artists": {
+                "M83": 22,
+                "The xx": 22
+            },
+            "guilds": {
+                "300000000000000001": {
+                    "songs_played": 44,
+                    "listening_time": 9240000,
+                    "songs": {
+                        "Midnight City": 18,
+                        "Wait": 14,
+                        "Intro": 12
+                    },
+                    "artists": {
+                        "M83": 22,
+                        "The xx": 22
+                    }
+                }
+            }
+        },
+        "200000000000000002": {
+            "songs_played": 39,
+            "listening_time": 8190000,
+            "songs": {
+                "Midnight City": 12,
+                "Intro": 16,
+                "Sunset Lover": 11
+            },
+            "artists": {
+                "M83": 19,
+                "The xx": 20
+            },
+            "guilds": {
+                "300000000000000001": {
+                    "songs_played": 39,
+                    "listening_time": 8190000,
+                    "songs": {
+                        "Midnight City": 12,
+                        "Intro": 16,
+                        "Sunset Lover": 11
+                    },
+                    "artists": {
+                        "M83": 19,
+                        "The xx": 20
+                    }
+                }
+            }
+        },
+        "200000000000000003": {
+            "songs_played": 45,
+            "listening_time": 9450000,
+            "songs": {
+                "Nights": 20,
+                "Ivy": 13,
+                "Pink + White": 12
+            },
+            "artists": {
+                "Frank Ocean": 22,
+                "Mac DeMarco": 23
+            },
+            "guilds": {
+                "300000000000000002": {
+                    "songs_played": 45,
+                    "listening_time": 9450000,
+                    "songs": {
+                        "Nights": 20,
+                        "Ivy": 13,
+                        "Pink + White": 12
+                    },
+                    "artists": {
+                        "Frank Ocean": 22,
+                        "Mac DeMarco": 23
+                    }
+                }
+            }
+        },
+        "200000000000000004": {
+            "songs_played": 42,
+            "listening_time": 8820000,
+            "songs": {
+                "Nights": 15,
+                "Pink + White": 17,
+                "Chamber of Reflection": 10
+            },
+            "artists": {
+                "Frank Ocean": 21,
+                "Mac DeMarco": 21
+            },
+            "guilds": {
+                "300000000000000002": {
+                    "songs_played": 42,
+                    "listening_time": 8820000,
+                    "songs": {
+                        "Nights": 15,
+                        "Pink + White": 17,
+                        "Chamber of Reflection": 10
+                    },
+                    "artists": {
+                        "Frank Ocean": 21,
+                        "Mac DeMarco": 21
+                    }
+                }
+            }
+        },
+        "200000000000000005": {
+            "songs_played": 41,
+            "listening_time": 8610000,
+            "songs": {
+                "505": 16,
+                "Fluorescent Adolescent": 13,
+                "Do I Wanna Know?": 12
+            },
+            "artists": {
+                "Arctic Monkeys": 41
+            },
+            "guilds": {
+                "300000000000000003": {
+                    "songs_played": 41,
+                    "listening_time": 8610000,
+                    "songs": {
+                        "505": 16,
+                        "Fluorescent Adolescent": 13,
+                        "Do I Wanna Know?": 12
+                    },
+                    "artists": {
+                        "Arctic Monkeys": 41
+                    }
+                }
+            }
+        },
+        "200000000000000006": {
+            "songs_played": 40,
+            "listening_time": 8400000,
+            "songs": {
+                "505": 11,
+                "Do I Wanna Know?": 15,
+                "R U Mine?": 14
+            },
+            "artists": {
+                "Arctic Monkeys": 40
+            },
+            "guilds": {
+                "300000000000000003": {
+                    "songs_played": 40,
+                    "listening_time": 8400000,
+                    "songs": {
+                        "505": 11,
+                        "Do I Wanna Know?": 15,
+                        "R U Mine?": 14
+                    },
+                    "artists": {
+                        "Arctic Monkeys": 40
+                    }
+                }
+            }
+        },
+        "200000000000000007": {
+            "songs_played": 42,
+            "listening_time": 8820000,
+            "songs": {
+                "Space Song": 18,
+                "Myth": 14,
+                "Lazuli": 10
+            },
+            "artists": {
+                "Beach House": 21,
+                "Cigarettes After Sex": 21
+            },
+            "guilds": {
+                "300000000000000004": {
+                    "songs_played": 42,
+                    "listening_time": 8820000,
+                    "songs": {
+                        "Space Song": 18,
+                        "Myth": 14,
+                        "Lazuli": 10
+                    },
+                    "artists": {
+                        "Beach House": 21,
+                        "Cigarettes After Sex": 21
+                    }
+                }
+            }
+        },
+        "200000000000000008": {
+            "songs_played": 41,
+            "listening_time": 8610000,
+            "songs": {
+                "Space Song": 13,
+                "Lazuli": 16,
+                "Apocalypse": 12
+            },
+            "artists": {
+                "Beach House": 20,
+                "Cigarettes After Sex": 21
+            },
+            "guilds": {
+                "300000000000000004": {
+                    "songs_played": 41,
+                    "listening_time": 8610000,
+                    "songs": {
+                        "Space Song": 13,
+                        "Lazuli": 16,
+                        "Apocalypse": 12
+                    },
+                    "artists": {
+                        "Beach House": 20,
+                        "Cigarettes After Sex": 21
+                    }
+                }
+            }
+        },
+        "200000000000000009": {
+            "songs_played": 45,
+            "listening_time": 9450000,
+            "songs": {
+                "Resonance": 19,
+                "Memory Reboot": 15,
+                "A Real Hero": 11
+            },
+            "artists": {
+                "HOME": 22,
+                "College": 23
+            },
+            "guilds": {
+                "300000000000000005": {
+                    "songs_played": 45,
+                    "listening_time": 9450000,
+                    "songs": {
+                        "Resonance": 19,
+                        "Memory Reboot": 15,
+                        "A Real Hero": 11
+                    },
+                    "artists": {
+                        "HOME": 22,
+                        "College": 23
+                    }
+                }
+            }
+        },
+        "200000000000000010": {
+            "songs_played": 42,
+            "listening_time": 8820000,
+            "songs": {
+                "Resonance": 14,
+                "A Real Hero": 16,
+                "Odyssey": 12
+            },
+            "artists": {
+                "HOME": 21,
+                "College": 21
+            },
+            "guilds": {
+                "300000000000000005": {
+                    "songs_played": 42,
+                    "listening_time": 8820000,
+                    "songs": {
+                        "Resonance": 14,
+                        "A Real Hero": 16,
+                        "Odyssey": 12
+                    },
+                    "artists": {
+                        "HOME": 21,
+                        "College": 21
+                    }
+                }
+            }
+        },
+        "200000000000000011": {
+            "songs_played": 42,
+            "listening_time": 8820000,
+            "songs": {
+                "The Less I Know The Better": 17,
+                "Feels Like We Only Go Backwards": 12,
+                "Borderline": 13
+            },
+            "artists": {
+                "Tame Impala": 42
+            },
+            "guilds": {
+                "300000000000000006": {
+                    "songs_played": 42,
+                    "listening_time": 8820000,
+                    "songs": {
+                        "The Less I Know The Better": 17,
+                        "Feels Like We Only Go Backwards": 12,
+                        "Borderline": 13
+                    },
+                    "artists": {
+                        "Tame Impala": 42
+                    }
+                }
+            }
+        },
+        "200000000000000012": {
+            "songs_played": 45,
+            "listening_time": 9450000,
+            "songs": {
+                "The Less I Know The Better": 14,
+                "Borderline": 16,
+                "Let It Happen": 15
+            },
+            "artists": {
+                "Tame Impala": 45
+            },
+            "guilds": {
+                "300000000000000006": {
+                    "songs_played": 45,
+                    "listening_time": 9450000,
+                    "songs": {
+                        "The Less I Know The Better": 14,
+                        "Borderline": 16,
+                        "Let It Happen": 15
+                    },
+                    "artists": {
+                        "Tame Impala": 45
+                    }
+                }
+            }
+        }
+    },
+    "guilds": {
+        "1460647209052803314": {
+            "songs_played": 412,
+            "listening_time": 37235100,
+            "songs": {
+                "505": 57,
+                "Paro": 2,
+                "Teri Yaad": 1,
+                "End of Beginning": 5,
+                "Apocalypse": 14,
+                "End of Time": 2,
+                "Jigsaw Falling Into Place": 1,
+                "Your Eyes (feat. Taqiya Zaman)": 2,
+                "Humsafar": 7,
+                "TUM SE HI": 3,
+                "Tere Liye": 2,
+                "Bang Bang": 2,
+                "Senorita": 2,
+                "Ek Main Aur Ekk Tu": 2,
+                "MATARGASHTI": 2,
+                "DIL KAA JO HAAL HAI": 1,
+                "Chahun Main Ya Naa": 2,
+                "AGAR TUM SAATH HO": 2,
+                "Sanam Re": 4,
+                "Raabta": 2,
+                "Khuda Jaane (From \"Bachna Ae Haseeno\")": 3,
+                "Dil Diyan Gallan (From \"Tiger Zinda Hai\")": 1,
+                "Paaro": 1,
+                "Pursuing My True Self": 8,
+                "Life Will Change": 14,
+                "Last Surprise": 3,
+                "Color Your Night": 4,
+                "Full Moon Full Life": 4,
+                "Reflections": 98,
+                "Wake Up, Get Up, Get Out There": 1,
+                "Weird Fishes / Arpeggi": 1,
+                "Burn My Dread (\"P3D\" ver.)": 2,
+                "Reflections (Instrumental)": 1,
+                "After Dark": 27,
+                "Sweater Weather": 44,
+                "Do I Wanna Know?": 21,
+                "Space Song": 18,
+                "Nothing's Gonna Hurt You Baby": 8,
+                "Resonance": 18,
+                "A Real Hero": 13,
+                "The Perfect Girl": 7
+            },
+            "artists": {
+                "Arctic Monkeys": 78,
+                "Aditya Rikhari": 4,
+                "Djo": 5,
+                "Cigarettes After Sex": 22,
+                "K-391": 2,
+                "Radiohead": 2,
+                "Barney Sku": 2,
+                "Akhil Sachdeva": 7,
+                "MOHIT CHAUHAN": 3,
+                "Atif Aslam": 2,
+                "Vishal-Shekhar, Benny Dayal, & Neeti Mohan": 2,
+                "Farhan Akhtar | Hrithik Roshan | Abhay Deol | Maria Del Mar Fernandez": 2,
+                "Benny Dayal": 2,
+                "Mohit Chauhan": 2,
+                "ABHIJEET BHATTACHARYA": 1,
+                "Palak Muchhal": 2,
+                "Arijit Singh": 2,
+                "Mithoon": 4,
+                "Pritam": 2,
+                "Vishal and Sheykhar": 4,
+                "Shihoko Hirata": 8,
+                "Lyn": 18,
+                "Lotus Juice": 4,
+                "Azumi Takahashi": 4,
+                "The Neighbourhood": 99,
+                "Yumi Kawamura": 2,
+                "Alhanii": 1,
+                "Mr.Kitty": 34,
+                "Toshifumi Hinata": 43,
+                "Beach House": 18,
+                "HOME": 18,
+                "College": 13
+            }
+        },
+        "1449869871692255304": {
+            "songs_played": 56,
+            "listening_time": 14771000,
+            "songs": {
+                "TUM SE HI": 5,
+                "Chahun Main Ya Naa": 5,
+                "AGAR TUM SAATH HO": 4,
+                "Sanam Re": 4,
+                "Humsafar": 5,
+                "Raabta": 4,
+                "Khuda Jaane (From \"Bachna Ae Haseeno\")": 4,
+                "Dil Diyan Gallan (From \"Tiger Zinda Hai\")": 4,
+                "Paaro": 3,
+                "Apocalypse": 1,
+                "Color Your Night": 3,
+                "Full Moon Full Life": 2,
+                "Burn My Dread (\"P3D\" ver.)": 2,
+                "Life Will Change": 2,
+                "Last Surprise": 2,
+                "It's Going Down Now": 2,
+                "Pursuing My True Self": 2,
+                "Burn My Dread": 2
+            },
+            "artists": {
+                "MOHIT CHAUHAN": 5,
+                "Palak Muchhal": 5,
+                "Arijit Singh": 4,
+                "Mithoon": 4,
+                "Akhil Sachdeva": 5,
+                "Pritam": 4,
+                "Vishal and Sheykhar": 8,
+                "Aditya Rikhari": 3,
+                "Cigarettes After Sex": 1,
+                "Lotus Juice": 3,
+                "Azumi Takahashi": 4,
+                "Yumi Kawamura": 4,
+                "Lyn": 4,
+                "Shihoko Hirata": 2
+            }
+        },
+        "773555947524063253": {
+            "songs_played": 10,
+            "listening_time": 2618000,
+            "songs": {
+                "Life Will Change": 4,
+                "Color Your Night": 3,
+                "Full Moon Full Life": 3
+            },
+            "artists": {
+                "Lyn": 4,
+                "Lotus Juice": 3,
+                "Azumi Takahashi": 3
+            }
+        },
+        "200000000000000001": {
+            "songs_played": 200,
+            "listening_time": 52100,
+            "songs": {
+                "Space Song": 37,
+                "Apocalypse": 18,
+                "After Dark": 33,
+                "The Perfect Girl": 9,
+                "Metamodernity": 32,
+                "505": 27,
+                "Resonance": 22,
+                "A Real Hero": 12,
+                "Nothing's Gonna Hurt You Baby": 10
+            },
+            "artists": {
+                "Beach House": 37,
+                "Cigarettes After Sex": 28,
+                "Mr.Kitty": 42,
+                "Vansire": 32,
+                "Arctic Monkeys": 27,
+                "HOME": 22,
+                "College": 12
+            }
+        },
+        "300000000000000001": {
+            "songs_played": 83,
+            "listening_time": 17430000,
+            "songs": {
+                "Midnight City": 30,
+                "Wait": 14,
+                "Intro": 28,
+                "Sunset Lover": 11
+            },
+            "artists": {
+                "M83": 41,
+                "The xx": 42
+            }
+        },
+        "300000000000000002": {
+            "songs_played": 87,
+            "listening_time": 18270000,
+            "songs": {
+                "Nights": 35,
+                "Ivy": 13,
+                "Pink + White": 29,
+                "Chamber of Reflection": 10
+            },
+            "artists": {
+                "Frank Ocean": 43,
+                "Mac DeMarco": 44
+            }
+        },
+        "300000000000000003": {
+            "songs_played": 81,
+            "listening_time": 17010000,
+            "songs": {
+                "505": 27,
+                "Fluorescent Adolescent": 13,
+                "Do I Wanna Know?": 27,
+                "R U Mine?": 14
+            },
+            "artists": {
+                "Arctic Monkeys": 81
+            }
+        },
+        "300000000000000004": {
+            "songs_played": 83,
+            "listening_time": 17430000,
+            "songs": {
+                "Space Song": 31,
+                "Myth": 14,
+                "Lazuli": 26,
+                "Apocalypse": 12
+            },
+            "artists": {
+                "Beach House": 41,
+                "Cigarettes After Sex": 42
+            }
+        },
+        "300000000000000005": {
+            "songs_played": 87,
+            "listening_time": 18270000,
+            "songs": {
+                "Resonance": 33,
+                "Memory Reboot": 15,
+                "A Real Hero": 27,
+                "Odyssey": 12
+            },
+            "artists": {
+                "HOME": 43,
+                "College": 44
+            }
+        },
+        "300000000000000006": {
+            "songs_played": 87,
+            "listening_time": 18270000,
+            "songs": {
+                "The Less I Know The Better": 31,
+                "Feels Like We Only Go Backwards": 12,
+                "Borderline": 29,
+                "Let It Happen": 15
+            },
+            "artists": {
+                "Tame Impala": 87
+            }
+        }
+    }
+}
